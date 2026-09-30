@@ -71,7 +71,7 @@ def get_match_sum(match_id):
 
         snap = player["stats"][-1]
 
-        ply = Player(0, player_id, player_name, snap["player_damage"], snap["net_worth"], player_team, 0)
+        ply = Player(0, match_id, player_id, player_name, snap["player_damage"], snap["net_worth"], player_team, 0)
         obj_list.append(ply)
 
     obj_list.sort(key=lambda x: x.player_damage, reverse=True)
