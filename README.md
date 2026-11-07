@@ -33,6 +33,5 @@ deadnlock/ranks/static/ranks/ - CSS and fonts
 - Rendering matplotlib charts server-side and returning them as HTTP responses
 
 # Whats next?
-- Bad idea to parse json using regex matching a text dump. Walking through 'json.loads()' instead
-- Add basic tests for correct output
+- Match prediction at each point in time (starter ML proj)
 
